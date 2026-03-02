@@ -1,0 +1,45 @@
+name: music_sdk
+description: A comprehensive music SDK for Flutter that integrates with multiple Chinese music platforms including Kuwo, Kugou, Tencent, NetEase, Migu, and Baidu music APIs.
+version: 1.0.0
+homepage: https://github.com/your-repo/music-sdk-flutter
+repository: https://github.com/your-repo/music-sdk-flutter
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+  dio: ^5.3.2
+  json_annotation: ^4.8.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.7
+  json_serializable: ^6.7.1
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+flutter:
+  # This section identifies this Flutter project as a plugin project.
+  # The 'pluginClass' and Android 'package' identifiers should not ordinarily
+  # be modified. They are used by the tooling to maintain consistency when
+  # adding or removing plugins.
+  plugin:
+    platforms:
+      android:
+        package: com.example.music_sdk
+        pluginClass: MusicSdkPlugin
+      ios:
+        pluginClass: MusicSdkPlugin
+      linux:
+        pluginClass: MusicSdkPlugin
+      macos:
+        pluginClass: MusicSdkPlugin
+      windows:
+        pluginClass: MusicSdkPlugin
